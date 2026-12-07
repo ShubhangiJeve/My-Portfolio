@@ -100,7 +100,7 @@ export default function ResumeTexRenderer({
             <div className="tex-exp-block">
               <div className="tex-exp-header-row">
                 <span className="tex-exp-role">• AI Engineer Intern</span>
-                <span className="tex-exp-date">November 2025 – Present</span>
+                <span className="tex-exp-date">January 2026 – Present</span>
               </div>
               <div className="tex-exp-sub-row">
                 <span className="tex-exp-company">COGNITBOTZ</span>

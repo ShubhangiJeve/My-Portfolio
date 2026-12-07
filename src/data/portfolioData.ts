@@ -42,7 +42,7 @@ export const portfolioData: PortfolioData = {
       company: 'COGNITBOTZ',
       companyUrl: undefined,
       location: 'Hyderabad, Telangana',
-      period: 'November 2025 – Present',
+      period: 'January 2026 – Present',
       startDate: '2025-11',
       endDate: 'Present',
       type: 'internship',
